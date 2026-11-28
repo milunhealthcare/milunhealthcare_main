@@ -444,6 +444,27 @@ export const productsData: Record<string, Product> = {
     packaging: "10 X 10 ALU-ALU Blister",
     manufacturer: "Milun Pharmaceuticals Limited",
   },
+  "prixsun-d3": {
+    name: "PRIXSUN-D3™ Oral Syrup",
+    slug: "prixsun-d3",
+    brandName: "PRIXSUN-D3",
+    genericName: "Vitamin D3 Oral Syrup",
+    tagline: "Vitamin D3 Oral Syrup",
+    icon: "Sun",
+    iconColor: "#FF8A00",
+    category: "Micronutrients",
+    images: [],
+    composition: "Vitamin D3 60,000 I.U. per 5 mL",
+    shortDescription: "Vitamin D3 oral syrup with 60,000 I.U. in each 5 mL. Pack of four bottles.",
+    description:
+      "PRIXSUN-D3™ is a Vitamin D3 oral syrup. Each 5 mL contains 60,000 I.U.; the packaging shows a four-bottle pack.",
+    benefits: ["Vitamin D3 oral syrup format", "60,000 I.U. per 5 mL", "Pack of four bottles"],
+    indications: ["Indications are not stated on the provided packaging image."],
+    dosage:
+      "The provided image states the concentration but does not show dosing directions. Follow the product label or a healthcare professional's instructions.",
+    storage: "Storage directions are not visible in the provided image. Follow the product label.",
+    packaging: "4 bottles pack",
+  },
 }
 
 export function getProductBySlug(slug: string): Product | undefined {

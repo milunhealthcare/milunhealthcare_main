@@ -7,6 +7,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { Card, CardContent } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
+import { getProductTitleColors } from "@/lib/product-title-colors"
 import {
   Pill,
   Heart,
@@ -32,6 +33,7 @@ export default function ProductsPage(): ReactElement {
     "doxy-mil-od": 0,
     "doxy-mil": 0,
     "etomil-90": 0,
+    "prixsun-d3": 0,
   })
 
   const productImages = {
@@ -64,6 +66,7 @@ export default function ProductsPage(): ReactElement {
     ],
     "doxy-mil": [{ src: "/doxy-mil.jpeg", alt: "Doxy Mil Tablets - Front View" }],
     "etomil-90": [{ src: "/ETOMIL-90.webp", alt: "Etomil-90 Tablets - Front View" }],
+    "prixsun-d3": [],
   }
 
   type ProductKey = keyof typeof productImages
@@ -90,8 +93,6 @@ export default function ProductsPage(): ReactElement {
       icon: Pill,
       iconWrap: "from-[#28A745]/10 to-[#007BFF]/10",
       iconClass: "text-[#28A745]",
-      titleClass: "text-[#2fba04]",
-      subtitleClass: "text-[#28A745]",
       buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Lycopene, Cyanocobalamin, Multimineral, Multivitamin & Antioxidants",
       href: "/products/mi-sum-vit",
@@ -103,8 +104,6 @@ export default function ProductsPage(): ReactElement {
       icon: Pill,
       iconWrap: "from-[#E6F0FA] to-[#F8FBFF]",
       iconClass: "text-[#007BFF]",
-      titleClass: "text-[#007BFF]",
-      subtitleClass: "text-[#28A745]",
       buttonClass: "from-[#007BFF] to-[#28A745] hover:from-[#28A745] hover:to-[#007BFF]",
       description: "Folic Acid for pregnancy support and daily wellness",
       href: "/products/boon-fol",
@@ -116,8 +115,6 @@ export default function ProductsPage(): ReactElement {
       icon: Bone,
       iconWrap: "from-orange-100 to-yellow-100",
       iconClass: "text-[#FF6200]",
-      titleClass: "text-[#007BFF]",
-      subtitleClass: "text-[#FF6200]",
       buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Calcium Citrate Malate, Vitamin D3, Magnesium & Zinc Sulphate",
       href: "/products/mi-cal-zm",
@@ -129,8 +126,6 @@ export default function ProductsPage(): ReactElement {
       icon: Activity,
       iconWrap: "from-blue-100 to-indigo-100",
       iconClass: "text-blue-600",
-      titleClass: "text-[#007BFF]",
-      subtitleClass: "text-blue-600",
       buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Etoricoxib 60mg and Thiocolchicoside 4mg",
       href: "/products/etomil-mr",
@@ -142,8 +137,6 @@ export default function ProductsPage(): ReactElement {
       icon: Sun,
       iconWrap: "from-[#E8F7EE] to-[#DDF5E8]",
       iconClass: "text-[#0F6B3F]",
-      titleClass: "text-[#0F6B3F]",
-      subtitleClass: "text-[#2B7A4B]",
       buttonClass: "from-[#0F6B3F] to-[#2B7A4B] hover:from-[#2B7A4B] hover:to-[#0F6B3F]",
       description: "Vitamin D3, Calcium & Glycine Complex",
       href: "/products/glycy-max-d3",
@@ -155,8 +148,6 @@ export default function ProductsPage(): ReactElement {
       icon: Dna,
       iconWrap: "from-green-100 to-emerald-100",
       iconClass: "text-green-600",
-      titleClass: "text-[#007BFF]",
-      subtitleClass: "text-green-600",
       buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Ubiquinol, Lycopene, L-Carnitine, L-Arginine, Folic Acid, Selenium & Astaxanthin",
       href: "/products/ferti-fa-q10",
@@ -168,8 +159,6 @@ export default function ProductsPage(): ReactElement {
       icon: Heart,
       iconWrap: "from-pink-100 to-red-100",
       iconClass: "text-pink-500",
-      titleClass: "text-[#E91E63]",
-      subtitleClass: "text-gray-700",
       buttonClass: "from-[#E91E63] to-[#FF69B4] hover:from-[#FF69B4] hover:to-[#E91E63]",
       description: "Doxylamine Succinate, Pyridoxine Hydrochloride (Vitamin B6)",
       href: "/products/doxy-mil-od",
@@ -181,8 +170,6 @@ export default function ProductsPage(): ReactElement {
       icon: Heart,
       iconWrap: "from-pink-100 to-red-100",
       iconClass: "text-pink-500",
-      titleClass: "text-[#E91E63]",
-      subtitleClass: "text-gray-700",
       buttonClass: "from-[#E91E63] to-[#FF69B4] hover:from-[#FF69B4] hover:to-[#E91E63]",
       description: "Doxylamine Succinate, Pyridoxine Hydrochloride (Vitamin B6)",
       href: "/products/doxy-mil",
@@ -194,11 +181,20 @@ export default function ProductsPage(): ReactElement {
       icon: Bone,
       iconWrap: "from-purple-100 to-violet-100",
       iconClass: "text-purple-600",
-      titleClass: "text-[#9333EA]",
-      subtitleClass: "text-gray-700",
       buttonClass: "from-[#9333EA] to-[#7C3AED] hover:from-[#7C3AED] hover:to-[#9333EA]",
       description: "Etoricoxib 90 mg",
       href: "/products/etomil-90",
+    },
+    {
+      key: "prixsun-d3" as ProductKey,
+      title: "PRIXSUN-D3™",
+      subtitle: "Oral Syrup",
+      icon: Sun,
+      iconWrap: "from-blue-100 to-orange-100",
+      iconClass: "text-[#FF8A00]",
+      buttonClass: "from-[#007BFF] to-[#FF8A00] hover:from-[#FF8A00] hover:to-[#007BFF]",
+      description: "Vitamin D3 oral syrup; each 5 mL contains 60,000 I.U. Pack of four bottles.",
+      href: "/products/prixsun-d3",
     },
     {
       key: "mi-cal-k2" as ProductKey,
@@ -207,8 +203,6 @@ export default function ProductsPage(): ReactElement {
       icon: Bone,
       iconWrap: "from-purple-100 to-pink-100",
       iconClass: "text-purple-600",
-      titleClass: "text-[#007BFF]",
-      subtitleClass: "text-purple-600",
       buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Calcium citrate malate, Calcitriol, Mg, Zink, Vitamin K2-7 & Methylcobalomine",
       href: "/products/mi-cal-k2",
@@ -330,15 +324,18 @@ export default function ProductsPage(): ReactElement {
                     </div>
 
                     <div>
-                      <h3 className={`text-lg font-black leading-snug ${product.titleClass}`}>
-                        {product.title} <span className={product.subtitleClass}>{product.subtitle}</span>
+                      <h3 className="text-lg font-black leading-snug">
+                        <span style={{ color: getProductTitleColors(product.key)?.onLight ?? "#003087" }}>
+                          {product.title}
+                        </span>{" "}
+                        <span className="text-slate-700">{product.subtitle}</span>
                       </h3>
                     </div>
 
                     <div className="relative my-4 rounded-2xl bg-gradient-to-br from-[#F1F7FD] to-[#F8FBFF] p-3">
                       <div className="flex justify-center">
                         <div className="relative flex h-56 w-full max-w-[280px] items-center justify-center">
-                          {product.key === "mi-cal-k2" ? (
+                          {product.key === "mi-cal-k2" || product.key === "prixsun-d3" ? (
                             <div className="flex h-full w-full items-center justify-center rounded-xl border border-dashed border-slate-300 bg-white/70 text-lg font-bold text-slate-500">
                               Coming Soon
                             </div>

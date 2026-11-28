@@ -9,6 +9,7 @@ import { useParams } from "next/navigation"
 import { Card, CardContent } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
 import { Button } from "@/components/ui/button"
+import { getProductTitleColors } from "@/lib/product-title-colors"
 import {
   Pill,
   Heart,
@@ -66,6 +67,11 @@ export default function ProductDetailPage(): ReactElement {
   }
 
   const IconComponent = getIconComponent(product.icon)
+  const dosageForm = ["Oral Syrup", "Capsules", "Tablets", "Syrup"].find((form) =>
+    product.name.endsWith(form),
+  )
+  const brandTitle = dosageForm ? product.name.slice(0, -dosageForm.length).trimEnd() : product.name
+  const titleColors = getProductTitleColors(product.slug)
 
   const nextImage = () => {
     setCurrentImageIndex((prev) => (prev + 1) % product.images.length)
@@ -139,7 +145,10 @@ export default function ProductDetailPage(): ReactElement {
                   {product.category}
                 </span>
               </div>
-              <h1 className="text-4xl font-black leading-tight sm:text-5xl lg:text-6xl">{product.name}</h1>
+              <h1 className="text-4xl font-black leading-tight sm:text-5xl lg:text-6xl">
+                <span style={{ color: titleColors?.onDark ?? "#FFFFFF" }}>{brandTitle}</span>
+                {dosageForm && <span className="text-white/90"> {dosageForm}</span>}
+              </h1>
               <p className="mt-4 text-xl font-semibold text-[#A7D4FF]">{product.tagline}</p>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-blue-100 sm:text-lg">
                 {product.shortDescription}
@@ -173,7 +182,7 @@ export default function ProductDetailPage(): ReactElement {
                   <div className="relative rounded-2xl bg-gradient-to-br from-[#F1F7FD] to-[#F8FBFF] p-3 sm:p-5">
                     <div className="flex justify-center">
                       <div className="relative flex h-[300px] w-full max-w-[460px] items-center justify-center sm:h-[380px] lg:h-[440px]">
-                        {product.slug === "mi-cal-k2" ? (
+                        {product.slug === "mi-cal-k2" || product.slug === "prixsun-d3" ? (
                           <div className="flex h-full w-full items-center justify-center rounded-2xl border border-dashed border-slate-300 bg-white/70 text-2xl font-bold text-slate-500">
                             Coming Soon
                           </div>

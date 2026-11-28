@@ -4,7 +4,7 @@ A modern, SEO-optimized pharmaceutical website built with Next.js 15, showcasing
 
 ## 🚀 Features
 
-- **10 Catalog Items, 12 Product Detail Records** - Two records (Mi L Gest and Mi D Max) are not currently listed and still use logo placeholder images.
+- **11 Catalog Items, 13 Product Detail Records** - Mi L Gest and Mi D Max are not currently listed; PrixSun-D3 is listed as coming soon.
 - **Dynamic Product Pages** - Individual pages for each product with full specifications
 - **SEO Optimized** - Meta tags, OpenGraph, Twitter Cards, JSON-LD structured data
 - **Dynamic Sitemap** - Auto-generated XML sitemap for search engines
@@ -26,6 +26,7 @@ A modern, SEO-optimized pharmaceutical website built with Next.js 15, showcasing
 10. **Doxy Mil™** - Pregnancy Nausea & Vomiting Relief
 11. **Etomil-90™** - Advanced COX-2 Inhibitor Pain Relief
 12. **EtoMil MR™** - Pain Relief & Muscle Relaxation
+13. **PRIXSUN-D3™** - Vitamin D3 Oral Syrup, 60,000 I.U. per 5 mL; four-bottle pack (coming soon)
 
 ## 🛠️ Tech Stack
 

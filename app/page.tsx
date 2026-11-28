@@ -11,6 +11,7 @@ import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
+import { getProductTitleColors } from "@/lib/product-title-colors"
 import {
   Phone,
   Mail,
@@ -291,7 +292,14 @@ export default function MilunHealthcare(): ReactElement {
                           className="h-full w-full object-contain"
                         />
                       </div>
-                      <h3 className="px-4 py-3 text-center font-bold text-[#003087]">{product.name}</h3>
+                      <h3
+                        className="px-4 py-3 text-center font-bold"
+                        style={{
+                          color: getProductTitleColors(product.href.split("/").pop() ?? "")?.onLight ?? "#003087",
+                        }}
+                      >
+                        {product.name}
+                      </h3>
                     </Link>
                   ))}
                 </div>
@@ -389,8 +397,11 @@ export default function MilunHealthcare(): ReactElement {
                     <Pill className="text-[#28A745]" size={22} />
                   </div>
                 </div>
-                <h3 className="mb-4 text-xl font-black text-[#003087]">
-                  My Sum Vit™ <span className="text-[#28A745]">Tablets</span>
+                <h3 className="mb-4 text-xl font-black">
+                  <span style={{ color: getProductTitleColors("mi-sum-vit")?.onLight ?? "#003087" }}>
+                    My Sum Vit™
+                  </span>{" "}
+                  <span className="text-slate-700">Tablets</span>
                 </h3>
 
                 <div className="relative mb-5 overflow-hidden rounded-2xl bg-gradient-to-br from-[#F4FAF7] via-[#F5F9FF] to-[#EAF3FF] p-3">
@@ -467,8 +478,9 @@ export default function MilunHealthcare(): ReactElement {
                     <Pill className="text-[#007BFF]" size={22} />
                   </div>
                 </div>
-                <h3 className="mb-4 text-xl font-black text-[#003087]">
-                  Boon Fol™ <span className="text-[#28A745]">Tablets</span>
+                <h3 className="mb-4 text-xl font-black">
+                  <span style={{ color: getProductTitleColors("boon-fol")?.onLight ?? "#003087" }}>Boon Fol™</span>{" "}
+                  <span className="text-slate-700">Tablets</span>
                 </h3>
                 <div className="relative mb-5 overflow-hidden rounded-2xl bg-gradient-to-br from-[#F1F7FF] to-[#E9F8EF] p-3">
                   <div className="flex h-60 justify-center">
@@ -510,7 +522,14 @@ export default function MilunHealthcare(): ReactElement {
                       />
                     </div>
                     <div className="flex items-center justify-between gap-3">
-                      <h3 className="text-xl font-black text-[#003087] group-hover:text-[#007BFF]">{product.name}</h3>
+                      <h3
+                        className="text-xl font-black"
+                        style={{
+                          color: getProductTitleColors(product.href.split("/").pop() ?? "")?.onLight ?? "#003087",
+                        }}
+                      >
+                        {product.name}
+                      </h3>
                       <span className="shrink-0 rounded-full bg-blue-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-blue-700">
                         View product
                       </span>
