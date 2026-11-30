@@ -36,24 +36,24 @@ import {
 
 const featuredProducts = [
   { src: "/SCROLL/Screenshot%202026-11-27%20234734.png", name: "Glycy Max-D3", href: "/products/glycy-max-d3" },
-  { src: "/SCROLL/my-sum-vit.png", name: "My Sum Vit", href: "/products/mi-sum-vit" },
+  { src: "/my-sum-vit-updated.jpeg", name: "My Sum Vit", href: "/products/mi-sum-vit" },
   { src: "/SCROLL/must-q10.png", name: "MUST-Q10", href: "/products/ferti-fa-q10" },
   { src: "/SCROLL/mi-cal-zm-2.png", name: "Mi Cal ZM", href: "/products/mi-cal-zm" },
   { src: "/SCROLL/ETOMIL-90.png", name: "ETOMIL-90", href: "/products/etomil-90" },
-  { src: "/SCROLL/eto-mil-mr.png", name: "Eto Mil MR", href: "/products/etomil-mr" },
-  { src: "/SCROLL/doxy-mil.png", name: "Doxy Mil", href: "/products/doxy-mil" },
-  { src: "/SCROLL/doxy-mil-od.png", name: "Doxy Mil-OD", href: "/products/doxy-mil-od" },
-  { src: "/SCROLL/boon-fol.png", name: "Boon-Fol", href: "/products/boon-fol" },
+  { src: "/eto-mil-mr.png", name: "Eto Mil MR", href: "/products/etomil-mr" },
+  { src: "/doxy-mil.png", name: "Doxy Mil", href: "/products/doxy-mil" },
+  { src: "/doxy-mil-od.png", name: "Doxy Mil-OD", href: "/products/doxy-mil-od" },
+  { src: "/boon-fol.png", name: "Boon-Fol", href: "/products/boon-fol" },
 ]
 
 const additionalHomeProducts = [
   { src: "/SCROLL/mi-cal-zm-2.png", name: "Mi Cal ZM™", href: "/products/mi-cal-zm" },
-  { src: "/SCROLL/eto-mil-mr.png", name: "EtoMil MR™", href: "/products/etomil-mr" },
-  { src: "/mi1.jpg", name: "Mi Cal K2™", href: "/products/mi-cal-k2" },
+  { src: "/eto-mil-mr.png", name: "EtoMil MR™", href: "/products/etomil-mr" },
+  { src: "/mi1.png", name: "Mi Cal K2™", href: "/products/mi-cal-k2" },
   { src: "/SCROLL/Screenshot%202026-11-27%20234734.png", name: "GLYCY MAX D3™", href: "/products/glycy-max-d3" },
   { src: "/SCROLL/must-q10.png", name: "MUST Q10™", href: "/products/ferti-fa-q10" },
-  { src: "/SCROLL/doxy-mil-od.png", name: "Doxy Mil-OD™", href: "/products/doxy-mil-od" },
-  { src: "/SCROLL/doxy-mil.png", name: "Doxy Mil™", href: "/products/doxy-mil" },
+  { src: "/doxy-mil-od.png", name: "Doxy Mil-OD™", href: "/products/doxy-mil-od" },
+  { src: "/doxy-mil.png", name: "Doxy Mil™", href: "/products/doxy-mil" },
   { src: "/SCROLL/ETOMIL-90.png", name: "Etomil-90™", href: "/products/etomil-90" },
 ]
 
@@ -72,11 +72,11 @@ export default function MilunHealthcare(): ReactElement {
 
   const productImages = {
     "mi-sum-vit": [
-      { src: "/my-sum-vit.jpeg", alt: "My Sum Vit Tablets - Front View" },
-      { src: "/my-sum-vit-2.jpeg", alt: "My Sum Vit Tablets - Side View" },
+      { src: "/my-sum-vit-updated.jpeg", alt: "My Sum Vit Tablets - Front View" },
+      { src: "/my-sum-vit-2.png", alt: "My Sum Vit Tablets - Side View" },
     ],
     "boon-fol": [
-      { src: "/boon-fol.jpeg", alt: "Boon Fol Tablets - Front View" },
+      { src: "/boon-fol.png", alt: "Boon Fol Tablets - Product Box and Blister Pack" },
     ],
   }
 

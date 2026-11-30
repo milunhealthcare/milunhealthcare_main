@@ -9,12 +9,6 @@ import { Card, CardContent } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
 import { getProductTitleColors } from "@/lib/product-title-colors"
 import {
-  Pill,
-  Heart,
-  Bone,
-  Activity,
-  Dna,
-  Sun,
   ChevronLeft,
   ChevronRight,
   Shield,
@@ -38,34 +32,33 @@ export default function ProductsPage(): ReactElement {
 
   const productImages = {
     "mi-sum-vit": [
-      { src: "/my-sum-vit.jpeg", alt: "My Sum Vit Tablets - Front View" },
-      { src: "/my-sum-vit-2.jpeg", alt: "My Sum Vit Tablets - Side View" },
+      { src: "/my-sum-vit-updated.jpeg", alt: "My Sum Vit Tablets - Front View" },
+      { src: "/my-sum-vit-2.png", alt: "My Sum Vit Tablets - Side View" },
     ],
-    "boon-fol": [{ src: "/boon-fol.jpeg", alt: "Boon Fol Tablets - Front View" }],
+    "boon-fol": [{ src: "/boon-fol.png", alt: "Boon Fol Tablets - Product Box and Blister Pack" }],
     "mi-cal-zm": [
-      { src: "/mi-cal-zm.jpeg", alt: "Mi Cal ZM Tablets - Front View" },
-      { src: "/mi-cal-zm-2.jpeg", alt: "Mi Cal ZM Tablets - Side View" },
-      { src: "/mi-cal-zm-3.jpeg", alt: "Mi Cal ZM Tablets - With Blister Pack" },
+      { src: "/mi-cal-zm.png", alt: "Mi Cal ZM Tablets - Front View" },
+      { src: "/mi-cal-zm-2.png", alt: "Mi Cal ZM Tablets - Side View" },
     ],
-    "etomil-mr": [{ src: "/eto-mil-mr.jpeg", alt: "EtoMil MR Tablets - Front View" }],
+    "etomil-mr": [{ src: "/eto-mil-mr.png", alt: "EtoMil MR Tablets - Product Box and Blister Pack" }],
     "mi-cal-k2": [
-      { src: "/mi1.jpg", alt: "Mi Cal K2 Tablets - Front View" },
-      { src: "/mi2.jpg", alt: "Mi Cal K2 Tablets - Side View with Details" },
+      { src: "/mi1.png", alt: "Mi Cal K2 Tablets - Front View" },
+      { src: "/mi2.png", alt: "Mi Cal K2 Tablets - Side View with Details" },
     ],
     "glycy-max-d3": [
-      { src: "/glycy-max-d3.jpeg", alt: "GLYCY MAX D3 Tablets - Front View" },
-      { src: "/glycy-max-d3-2.jpeg", alt: "GLYCY MAX D3 Tablets - Side View" },
+      { src: "/glycy-max-d3.png", alt: "GLYCY MAX D3 Tablets - Front View" },
+      { src: "/glycy-max-d3-2.png", alt: "GLYCY MAX D3 Tablets - Side View" },
     ],
     "ferti-fa-q10": [
-      { src: "/must-q10.jpeg", alt: "MUST Q10 Tablets - Front View" },
-      { src: "/must-q10-2.jpeg", alt: "MUST Q10 Tablets - Side View" },
+      { src: "/must-q10.png", alt: "MUST Q10 Tablets - Front View" },
+      { src: "/must-q10-2.png", alt: "MUST Q10 Tablets - Side View" },
     ],
     "doxy-mil-od": [
-      { src: "/doxy-mil-od.jpeg", alt: "Doxy Mil-OD Tablets - Front View" },
-      { src: "/doxy-mil-od-3.jpeg", alt: "Doxy Mil-OD Tablets - With Blister Pack" },
+      { src: "/doxy-mil-od.png", alt: "Doxy Mil-OD Tablets - Product Box and Blister Pack" },
+      { src: "/doxy-mil-od-2.jpg", alt: "Doxy Mil-OD Tablets - Alternate Product Box View" },
     ],
-    "doxy-mil": [{ src: "/doxy-mil.jpeg", alt: "Doxy Mil Tablets - Front View" }],
-    "etomil-90": [{ src: "/ETOMIL-90.webp", alt: "Etomil-90 Tablets - Front View" }],
+    "doxy-mil": [{ src: "/doxy-mil.png", alt: "Doxy Mil Tablets - Product Box and Blister Pack" }],
+    "etomil-90": [{ src: "/ETOMIL-90.png", alt: "Etomil-90 Tablets - Front View" }],
     "prixsun-d3": [],
   }
 
@@ -90,10 +83,6 @@ export default function ProductsPage(): ReactElement {
       key: "mi-sum-vit" as ProductKey,
       title: "My Sum Vit™",
       subtitle: "Tablets",
-      icon: Pill,
-      iconWrap: "from-[#28A745]/10 to-[#007BFF]/10",
-      iconClass: "text-[#28A745]",
-      buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Lycopene, Cyanocobalamin, Multimineral, Multivitamin & Antioxidants",
       href: "/products/mi-sum-vit",
     },
@@ -101,10 +90,6 @@ export default function ProductsPage(): ReactElement {
       key: "boon-fol" as ProductKey,
       title: "Boon Fol™",
       subtitle: "Tablets",
-      icon: Pill,
-      iconWrap: "from-[#E6F0FA] to-[#F8FBFF]",
-      iconClass: "text-[#007BFF]",
-      buttonClass: "from-[#007BFF] to-[#28A745] hover:from-[#28A745] hover:to-[#007BFF]",
       description: "Folic Acid for pregnancy support and daily wellness",
       href: "/products/boon-fol",
     },
@@ -112,10 +97,6 @@ export default function ProductsPage(): ReactElement {
       key: "mi-cal-zm" as ProductKey,
       title: "Mi Cal ZM™",
       subtitle: "Tablets",
-      icon: Bone,
-      iconWrap: "from-orange-100 to-yellow-100",
-      iconClass: "text-[#FF6200]",
-      buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Calcium Citrate Malate, Vitamin D3, Magnesium & Zinc Sulphate",
       href: "/products/mi-cal-zm",
     },
@@ -123,10 +104,6 @@ export default function ProductsPage(): ReactElement {
       key: "etomil-mr" as ProductKey,
       title: "EtoMil MR™",
       subtitle: "Tablets",
-      icon: Activity,
-      iconWrap: "from-blue-100 to-indigo-100",
-      iconClass: "text-blue-600",
-      buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Etoricoxib 60mg and Thiocolchicoside 4mg",
       href: "/products/etomil-mr",
     },
@@ -134,10 +111,6 @@ export default function ProductsPage(): ReactElement {
       key: "glycy-max-d3" as ProductKey,
       title: "GLYCY MAX D3™",
       subtitle: "Tablets",
-      icon: Sun,
-      iconWrap: "from-[#E8F7EE] to-[#DDF5E8]",
-      iconClass: "text-[#0F6B3F]",
-      buttonClass: "from-[#0F6B3F] to-[#2B7A4B] hover:from-[#2B7A4B] hover:to-[#0F6B3F]",
       description: "Vitamin D3, Calcium & Glycine Complex",
       href: "/products/glycy-max-d3",
     },
@@ -145,10 +118,6 @@ export default function ProductsPage(): ReactElement {
       key: "ferti-fa-q10" as ProductKey,
       title: "MUST Q10™",
       subtitle: "Tablets",
-      icon: Dna,
-      iconWrap: "from-green-100 to-emerald-100",
-      iconClass: "text-green-600",
-      buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Ubiquinol, Lycopene, L-Carnitine, L-Arginine, Folic Acid, Selenium & Astaxanthin",
       href: "/products/ferti-fa-q10",
     },
@@ -156,10 +125,6 @@ export default function ProductsPage(): ReactElement {
       key: "doxy-mil-od" as ProductKey,
       title: "Doxy Mil-OD™",
       subtitle: "Tablets",
-      icon: Heart,
-      iconWrap: "from-pink-100 to-red-100",
-      iconClass: "text-pink-500",
-      buttonClass: "from-[#E91E63] to-[#FF69B4] hover:from-[#FF69B4] hover:to-[#E91E63]",
       description: "Doxylamine Succinate, Pyridoxine Hydrochloride (Vitamin B6)",
       href: "/products/doxy-mil-od",
     },
@@ -167,10 +132,6 @@ export default function ProductsPage(): ReactElement {
       key: "doxy-mil" as ProductKey,
       title: "Doxy Mil™",
       subtitle: "Tablets",
-      icon: Heart,
-      iconWrap: "from-pink-100 to-red-100",
-      iconClass: "text-pink-500",
-      buttonClass: "from-[#E91E63] to-[#FF69B4] hover:from-[#FF69B4] hover:to-[#E91E63]",
       description: "Doxylamine Succinate, Pyridoxine Hydrochloride (Vitamin B6)",
       href: "/products/doxy-mil",
     },
@@ -178,10 +139,6 @@ export default function ProductsPage(): ReactElement {
       key: "etomil-90" as ProductKey,
       title: "Etomil-90™",
       subtitle: "Tablets",
-      icon: Bone,
-      iconWrap: "from-purple-100 to-violet-100",
-      iconClass: "text-purple-600",
-      buttonClass: "from-[#9333EA] to-[#7C3AED] hover:from-[#7C3AED] hover:to-[#9333EA]",
       description: "Etoricoxib 90 mg",
       href: "/products/etomil-90",
     },
@@ -189,10 +146,6 @@ export default function ProductsPage(): ReactElement {
       key: "prixsun-d3" as ProductKey,
       title: "PRIXSUN-D3™",
       subtitle: "Oral Syrup",
-      icon: Sun,
-      iconWrap: "from-blue-100 to-orange-100",
-      iconClass: "text-[#FF8A00]",
-      buttonClass: "from-[#007BFF] to-[#FF8A00] hover:from-[#FF8A00] hover:to-[#007BFF]",
       description: "Vitamin D3 oral syrup; each 5 mL contains 60,000 I.U. Pack of four bottles.",
       href: "/products/prixsun-d3",
     },
@@ -200,10 +153,6 @@ export default function ProductsPage(): ReactElement {
       key: "mi-cal-k2" as ProductKey,
       title: "Mi Cal K2™",
       subtitle: "Tablets",
-      icon: Bone,
-      iconWrap: "from-purple-100 to-pink-100",
-      iconClass: "text-purple-600",
-      buttonClass: "from-[#28A745] to-[#007BFF] hover:from-[#007BFF] hover:to-[#28A745]",
       description: "Calcium citrate malate, Calcitriol, Mg, Zink, Vitamin K2-7 & Methylcobalomine",
       href: "/products/mi-cal-k2",
     },
@@ -274,7 +223,7 @@ export default function ProductsPage(): ReactElement {
                 </div>
                 <div className="mt-4 flex h-56 items-center justify-center sm:h-72">
                   <Image
-                    src="/SCROLL/my-sum-vit.png"
+                    src="/my-sum-vit-updated.jpeg"
                     alt="My Sum Vit tablets product packaging"
                     width={500}
                     height={320}
@@ -307,36 +256,20 @@ export default function ProductsPage(): ReactElement {
 
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {products.map((product) => {
-              const Icon = product.icon
               const images = productImages[product.key]
               const currentImage = images[currentImageIndex[product.key]]
 
               return (
                 <Card
                   key={product.key}
-                  className="group h-full overflow-hidden rounded-[24px] border border-slate-200/80 bg-white shadow-[0_12px_30px_rgba(15,23,42,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#007BFF]/25 hover:shadow-[0_24px_60px_rgba(0,123,255,0.12)]"
+                  className="group h-full overflow-hidden rounded-[20px] border border-slate-200 bg-white shadow-none transition-shadow duration-300 hover:shadow-[0_12px_32px_rgba(15,23,42,0.08)]"
                 >
-                  <CardContent className="flex h-full flex-col p-4 sm:p-5">
-                    <div className="mb-5 flex justify-center">
-                      <div className={`rounded-full bg-gradient-to-r ${product.iconWrap} p-3`}>
-                        <Icon className={product.iconClass} size={32} />
-                      </div>
-                    </div>
-
-                    <div>
-                      <h3 className="text-lg font-black leading-snug">
-                        <span style={{ color: getProductTitleColors(product.key)?.onLight ?? "#003087" }}>
-                          {product.title}
-                        </span>{" "}
-                        <span className="text-slate-700">{product.subtitle}</span>
-                      </h3>
-                    </div>
-
-                    <div className="relative my-4 rounded-2xl bg-gradient-to-br from-[#F1F7FD] to-[#F8FBFF] p-3">
+                  <CardContent className="flex h-full flex-col p-5 sm:p-6">
+                    <div className="relative mb-6 overflow-hidden rounded-[16px] bg-slate-50">
                       <div className="flex justify-center">
-                        <div className="relative flex h-56 w-full max-w-[280px] items-center justify-center">
+                        <div className="relative flex h-48 w-full items-center justify-center">
                           {product.key === "mi-cal-k2" || product.key === "prixsun-d3" ? (
-                            <div className="flex h-full w-full items-center justify-center rounded-xl border border-dashed border-slate-300 bg-white/70 text-lg font-bold text-slate-500">
+                            <div className="flex h-full w-full items-center justify-center text-lg font-semibold text-slate-500">
                               Coming Soon
                             </div>
                           ) : (
@@ -347,7 +280,7 @@ export default function ProductsPage(): ReactElement {
                                 width={280}
                                 height={280}
                                 loading="lazy"
-                                className="h-full w-full rounded-xl object-contain p-2 transition-transform duration-500 group-hover:scale-[1.03]"
+                                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                               />
                               {images.length > 1 && (
                                 <>
@@ -355,7 +288,7 @@ export default function ProductsPage(): ReactElement {
                                     type="button"
                                     aria-label={`Previous ${product.title} image`}
                                     onClick={() => prevImage(product.key)}
-                                    className="absolute left-1 top-1/2 -translate-y-1/2 rounded-full bg-white/95 p-2 shadow-md transition-transform hover:scale-110"
+                                    className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-white/90 p-2 shadow transition-transform hover:scale-110"
                                   >
                                     <ChevronLeft className="text-[#007BFF]" size={16} />
                                   </button>
@@ -363,7 +296,7 @@ export default function ProductsPage(): ReactElement {
                                     type="button"
                                     aria-label={`Next ${product.title} image`}
                                     onClick={() => nextImage(product.key)}
-                                    className="absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-white/95 p-2 shadow-md transition-transform hover:scale-110"
+                                    className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-white/90 p-2 shadow transition-transform hover:scale-110"
                                   >
                                     <ChevronRight className="text-[#007BFF]" size={16} />
                                   </button>
@@ -375,7 +308,7 @@ export default function ProductsPage(): ReactElement {
                       </div>
 
                       {product.key !== "mi-cal-k2" && images.length > 1 && (
-                        <div className="mt-3 flex justify-center gap-2">
+                        <div className="absolute bottom-3 left-0 right-0 flex justify-center gap-2">
                           {images.map((_, index) => (
                             <button
                               key={index}
@@ -384,7 +317,7 @@ export default function ProductsPage(): ReactElement {
                               aria-current={currentImageIndex[product.key] === index}
                               onClick={() => setCurrentImageIndex((prev) => ({ ...prev, [product.key]: index }))}
                               className={`h-2.5 w-2.5 rounded-full transition-all duration-300 ${
-                                currentImageIndex[product.key] === index ? "scale-125 bg-[#007BFF]" : "bg-slate-300"
+                                currentImageIndex[product.key] === index ? "scale-125 bg-white" : "bg-white/60"
                               }`}
                             />
                           ))}
@@ -392,13 +325,19 @@ export default function ProductsPage(): ReactElement {
                       )}
                     </div>
 
-                    <p className="flex-1 text-sm leading-relaxed text-slate-600">{product.description}</p>
+                    <h3 className="text-xl font-semibold leading-snug">
+                      <span style={{ color: getProductTitleColors(product.key)?.onLight ?? "#003087" }}>
+                        {product.title}
+                      </span>{" "}
+                      <span className="text-slate-700">{product.subtitle}</span>
+                    </h3>
 
-                    <div className="mt-5">
+                    <p className="mt-3 flex-1 text-base leading-[1.7] text-slate-500">{product.description}</p>
+
+                    <div className="mt-5 flex justify-center">
                       <Link href={product.href}>
-                        <Button className={`w-full rounded-xl bg-gradient-to-r ${product.buttonClass} px-5 py-3 font-bold text-white shadow-sm transition-all duration-300`}>
-                          View product
-                          <ChevronRight className="ml-1" size={17} />
+                        <Button className="h-[50px] w-[220px] rounded-full bg-gradient-to-r from-[#007BFF] to-[#28A745] px-8 text-base font-bold text-white shadow-none transition-all duration-300 hover:from-[#28A745] hover:to-[#007BFF]">
+                          Know More
                         </Button>
                       </Link>
                     </div>

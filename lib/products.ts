@@ -31,8 +31,8 @@ export const productsData: Record<string, Product> = {
     iconColor: "#28A745",
     category: "Multivitamins",
     images: [
-      { src: "/my-sum-vit.jpeg", alt: "My Sum Vit Tablets - Front View" },
-      { src: "/my-sum-vit-2.jpeg", alt: "My Sum Vit Tablets - Side View" },
+      { src: "/my-sum-vit-updated.jpeg", alt: "My Sum Vit Tablets - Front View" },
+      { src: "/my-sum-vit-2.png", alt: "My Sum Vit Tablets - Side View" },
     ],
     composition: "Lycopene, Cyanocobalamin, Multimineral, Multivitamin & Antioxidants",
     shortDescription: "Balanced daily supplement for wellness, vitality, and nutritional support.",
@@ -67,7 +67,7 @@ export const productsData: Record<string, Product> = {
     iconColor: "#007BFF",
     category: "Maternal Care",
     images: [
-      { src: "/boon-fol.jpeg", alt: "Boon Fol Tablets - Front View" },
+      { src: "/boon-fol.png", alt: "Boon Fol Tablets - Product Box and Blister Pack" },
     ],
     composition: "Folic Acid",
     shortDescription: "A trusted folic acid supplement for maternal health, pregnancy support, and daily wellness.",
@@ -99,9 +99,8 @@ export const productsData: Record<string, Product> = {
     iconColor: "#FF6200",
     category: "Bone Health",
     images: [
-      { src: "/mi-cal-zm.jpeg", alt: "Mi Cal ZM Tablets - Front View" },
-      { src: "/mi-cal-zm-2.jpeg", alt: "Mi Cal ZM Tablets - Side View" },
-      { src: "/mi-cal-zm-3.jpeg", alt: "Mi Cal ZM Tablets - With Blister Pack" },
+      { src: "/mi-cal-zm.png", alt: "Mi Cal ZM Tablets - Front View" },
+      { src: "/mi-cal-zm-2.png", alt: "Mi Cal ZM Tablets - Side View" },
     ],
     composition: "Calcium Citrate Malate, Vitamin D3, Magnesium & Zinc Sulphate",
     shortDescription: "Comprehensive bone health supplement with calcium, vitamin D3, magnesium, and zinc for strong bones.",
@@ -136,8 +135,8 @@ export const productsData: Record<string, Product> = {
     iconColor: "#9333EA",
     category: "Bone Health",
     images: [
-      { src: "/mi1.jpg", alt: "Mi Cal K2 Tablets - Front View" },
-      { src: "/mi2.jpg", alt: "Mi Cal K2 Tablets - Side View" },
+      { src: "/mi1.png", alt: "Mi Cal K2 Tablets - Front View" },
+      { src: "/mi2.png", alt: "Mi Cal K2 Tablets - Side View" },
     ],
     composition: "Calcium Citrate, Menatetrenone (Vitamin K2), Cholecalciferol (Vitamin D3) & Magnesium",
     shortDescription: "Complete bone health supplement combining calcium, vitamin K2, and vitamin D3 for stronger bones.",
@@ -247,8 +246,8 @@ export const productsData: Record<string, Product> = {
     iconColor: "#0F6B3F",
     category: "Micronutrients",
     images: [
-      { src: "/glycy-max-d3.jpeg", alt: "GLYCY MAX D3 Tablets - Front View" },
-      { src: "/glycy-max-d3-2.jpeg", alt: "GLYCY MAX D3 Tablets - Side View" },
+      { src: "/glycy-max-d3.png", alt: "GLYCY MAX D3 Tablets - Front View" },
+      { src: "/glycy-max-d3-2.png", alt: "GLYCY MAX D3 Tablets - Side View" },
     ],
     composition: "Vitamin D3, Calcium, Glycine, and essential micronutrients",
     shortDescription: "A daily supplement for bone strength, vitamin D3 support, and overall wellness.",
@@ -283,8 +282,8 @@ export const productsData: Record<string, Product> = {
     iconColor: "#28A745",
     category: "Fertility",
     images: [
-      { src: "/must-q10.jpeg", alt: "MUST Q10 Tablets - Front View" },
-      { src: "/must-q10-2.jpeg", alt: "MUST Q10 Tablets - Side View" },
+      { src: "/must-q10.png", alt: "MUST Q10 Tablets - Front View" },
+      { src: "/must-q10-2.png", alt: "MUST Q10 Tablets - Side View" },
     ],
     composition: "Ubiquinol, Lycopene, L-Carnitine, L-Arginine, Folic Acid, Selenium & Astaxanthin",
     shortDescription: "Premium fertility supplement combining CoQ10 and antioxidants for enhanced reproductive health.",
@@ -320,8 +319,8 @@ export const productsData: Record<string, Product> = {
     iconColor: "#E91E63",
     category: "Maternal Care",
     images: [
-      { src: "/doxy-mil-od.jpeg", alt: "Doxy Mil-OD Tablets - Front View" },
-      { src: "/doxy-mil-od-3.jpeg", alt: "Doxy Mil-OD Tablets - With Blister Pack" },
+      { src: "/doxy-mil-od.png", alt: "Doxy Mil-OD Tablets - Product Box and Blister Pack" },
+      { src: "/doxy-mil-od-2.jpg", alt: "Doxy Mil-OD Tablets - Alternate Product Box View" },
     ],
     composition: "Doxylamine Succinate, Pyridoxine Hydrochloride (Vitamin B6)",
     shortDescription: "Safe and effective relief from pregnancy nausea and vomiting.",
@@ -355,7 +354,7 @@ export const productsData: Record<string, Product> = {
     iconColor: "#E91E63",
     category: "Maternal Care",
     images: [
-      { src: "/doxy-mil.jpeg", alt: "Doxy Mil Tablets - Front View" },
+      { src: "/doxy-mil.png", alt: "Doxy Mil Tablets - Product Box and Blister Pack" },
     ],
     composition: "Doxylamine Succinate, Pyridoxine Hydrochloride (Vitamin B6)",
     shortDescription: "Safe and effective relief from pregnancy nausea and vomiting.",
@@ -386,7 +385,7 @@ export const productsData: Record<string, Product> = {
     iconColor: "#9333EA",
     category: "Pain Management",
     images: [
-      { src: "/ETOMIL-90.webp", alt: "Etomil-90 Tablets - Front View" },
+      { src: "/ETOMIL-90.png", alt: "Etomil-90 Tablets - Front View" },
     ],
     composition: "Etoricoxib 90 mg",
     shortDescription: "Potent selective COX-2 inhibitor for effective pain and inflammation management.",
@@ -420,7 +419,7 @@ export const productsData: Record<string, Product> = {
     iconColor: "#007BFF",
     category: "Pain Management",
     images: [
-      { src: "/eto-mil-mr.jpeg", alt: "EtoMil MR Tablets - Front View" },
+      { src: "/eto-mil-mr.png", alt: "EtoMil MR Tablets - Product Box and Blister Pack" },
     ],
     composition: "Etoricoxib 60mg and Thiocolchicoside 4mg",
     shortDescription: "Dual-action formula combining pain relief with muscle relaxation for maximum therapeutic benefit.",
